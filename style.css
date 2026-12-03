@@ -4,7 +4,7 @@ Theme URI: https://github.com/summit-mkt/northstar-theme
 Description: Northstar Theme is a child theme of Hello Elementor, created by Summit Marketing team
 Author: Summit Marketing Team
 Template: hello-elementor
-Version: 2.0.9.6.2
+Version: 2.0.9.6.3
 Text Domain: hello-elementor-child
 License: GNU General Public License v3 or later.
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -243,51 +243,10 @@ p, li {
   font-size: var(--txt-size__base);
 }
 
-/* 
-.e-list-item.e-list-item-base > .e-list-item__marker {
-  flex-shrink: 0;
-  flex-grow: 0;
-  flex-basis: 1rem;
-
-  width: 1rem;
-  height: 1rem;
-  min-width: 1rem;
-  min-height: 1rem;
-
-  -webkit-mask-image: url('/wp-content/uploads/2026/11/circle-check-regular.svg');
-  mask-image: url('/wp-content/uploads/2026/11/circle-check-regular.svg');
-  -webkit-mask-size: contain;
-  mask-size: contain;
-  -webkit-mask-repeat: no-repeat;
-  mask-repeat: no-repeat;
-  -webkit-mask-position: center;
-  mask-position: center;
-
-  background-color: black;
-  transition: background-color 0.2s ease;
-
-  > .e-svg-base {
-    display: none;
-  }
-} */
-
-.e-list-item__marker:hover > svg > path {
+.e-list-item__base:hover > svg > path {
   fill: var(--secondary);
 }
 
-
-
-/* 
-Doesn't work for Brand Section
-
-Brand Section flex should collapse in between desktop-mobile. Media query maybe.
-
-section {
-  display: flex;  
-  flex-direction: column; 
-} */
-
-/* Fit Images */
 
 :is(.e-flexbox-base, .flex-col) > :is(.image__full-width, .image__full-width-mob), img {
   min-width: 0;
@@ -423,7 +382,7 @@ input[type="checkbox"], input[type="radio"] {
     background-image: none;
   }
 
-  img.hide__mobile-only, img.hide__desk-tabl {
+  img.mobile-only, img.hide__desk-tabl {
     display: block;
   }
 }

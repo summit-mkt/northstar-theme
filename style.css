@@ -237,10 +237,18 @@ h3 {
   & .flex-stack-mobile {
     row-gap: 0px;
   }
+
+  & .e-background-video__media {
+    object-position: 70% 50%;
+  }
 }
 
 p, li {
   font-size: var(--txt-size__base);
+}
+
+.e-list-item-base svg {
+  transform: translateZ(0);
 }
 
 .e-list-item-base:hover svg path {
@@ -376,8 +384,12 @@ input[type="checkbox"], input[type="radio"] {
 
 
 @media (min-width: 768px) and (max-width: 1023.98px) {
-  #closer {
+  #closer.closer-promo__bg-overlay {
     background-position: 0% 0%, 65% 50%;
+  }
+
+  #closer.closer-ppg__bg-overlay {
+    background-position: 0% 0%, 35% 50%;
   }
 }
 

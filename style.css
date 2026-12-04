@@ -374,6 +374,14 @@ input[type="checkbox"], input[type="radio"] {
 
 }
 
+label[for="form-field-consent"] small {
+    pointer-events: none;
+}
+
+label[for="form-field-consent"] small a {
+    pointer-events: auto;
+}
+
 #brand__media-container video {
   object-position: bottom right;
 }

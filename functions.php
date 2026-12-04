@@ -87,9 +87,8 @@ add_shortcode('title', 'location_title_shortcode');
 
 // Create shortcode [location_name]
 function location_name_shortcode() {
-    return get_field('option_ns_location', 'option');
+    return get_field('ns_location', 'option');
 }
-
 add_shortcode('location_name', 'location_name_shortcode');
 
 // Create shortcode [brand_video]

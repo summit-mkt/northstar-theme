@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
 }
 
-define( 'HELLO_ELEMENTOR_CHILD_VERSION', '2.0.9.6.7' );
+define( 'HELLO_ELEMENTOR_CHILD_VERSION', '2.0.9.6.8' );
 
 /**
  * Load child theme scripts & styles.
@@ -158,3 +158,15 @@ function elementor_form_tel_field_validation( $field, $record, $ajax_handler ) {
     }
 }
 add_action( 'elementor_pro/forms/validation/tel', 'elementor_form_tel_field_validation', 10, 3 );
+
+add_action('wp_footer', function () {
+    if (!is_page('public-notice')) return; // only the landing page
+
+    $value = get_field('notice_phone_number');
+    if (!$value) return;
+
+    printf(
+        '<script>window.ACF_DATA = %s;</script>',
+        wp_json_encode(['myField' => $value])
+    );
+});

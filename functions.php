@@ -160,7 +160,7 @@ function elementor_form_tel_field_validation( $field, $record, $ajax_handler ) {
 add_action( 'elementor_pro/forms/validation/tel', 'elementor_form_tel_field_validation', 10, 3 );
 
 add_action('wp_footer', function () {
-    if (!is_page('public-notice')) return; // only the landing page
+    if (!is_page('Public Notice')) return; // only the landing page
 
     $value = get_field('notice_phone_number');
     if (!$value) return;

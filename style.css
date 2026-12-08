@@ -4,7 +4,7 @@ Theme URI: https://github.com/summit-mkt/northstar-theme
 Description: Northstar Theme is a child theme of Hello Elementor, created by Summit Marketing team
 Author: Summit Marketing Team
 Template: hello-elementor
-Version: 2.0.9.7.1
+Version: 2.0.9.7.2
 Text Domain: hello-elementor-child
 License: GNU General Public License v3 or later.
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -81,6 +81,7 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
   line-height: 1.1;
+  font-variant-numeric: tabular-nums;
 }
 
 @media (max-width: 1024px) {
@@ -162,7 +163,7 @@ label {
 
 sub,
 sup {
-  font-size: 75%;
+  font-size: 70%;
   line-height: 0;
   position: relative;
   vertical-align: baseline;
@@ -536,12 +537,14 @@ label[for="form-field-consent"] small a {
 }
 
 form[name="public_notice"] {
-  .elementor-field-group-consent #form-field-consent {
-    border: 1px solid #DEDEDE;
-  }
-
   .elementor-field-group-consent .elementor-field-subgroup {
   text-align: left !important;
 
+  }
+
+}
+form[name="public_notice"],#seminar-form-top,#seminar-form-bottom {
+  .elementor-field-group-consent #form-field-consent {
+    border: 1px solid #DEDEDE;
   }
 }
